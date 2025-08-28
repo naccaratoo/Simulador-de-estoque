@@ -1,0 +1,223 @@
+# 🏗️ INVENTORY SIMULATOR - Git Ignore Configuration
+# Excludes files and directories that shouldn't be tracked in version control
+# Based on PLANNING.md specifications and TypeScript best practices
+
+# ==========================================
+# 🔨 COMPILED OUTPUT & BUILD ARTIFACTS
+# ==========================================
+/dist/
+/build/
+*.js.map
+*.js
+# Keep JavaScript files in scripts folder for utilities
+!scripts/**/*.js
+
+# TypeScript build info
+*.tsbuildinfo
+.tsbuildinfo
+
+# ==========================================
+# 📦 DEPENDENCIES & PACKAGE MANAGERS  
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package manager lock files (keep only one)
+# Uncomment the one you're NOT using:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ==========================================
+# 🖥️ IDE & EDITOR FILES
+# ==========================================
+# VS Code user-specific settings
+.vscode/settings.json
+.vscode/launch.json
+
+# Other IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.vim
+.netrwhist
+
+# ==========================================
+# 🖱️ OPERATING SYSTEM FILES
+# ==========================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+.nfs*
+
+# ==========================================
+# 📊 LOGS & RUNTIME FILES
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# 🧪 TESTING & COVERAGE
+# ==========================================
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output
+
+# Jest
+.jest/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# ==========================================
+# 🔐 ENVIRONMENT & SECURITY
+# ==========================================
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API keys and sensitive data
+.env.*.local
+secrets.json
+*.key
+*.pem
+
+# ==========================================
+# 📱 DEPLOYMENT & DISTRIBUTION
+# ==========================================
+# GitHub Pages deployment (if using gh-pages branch strategy)
+# Uncomment if needed:
+# .publish/
+
+# Netlify
+.netlify/
+
+# Vercel
+.vercel/
+
+# ==========================================
+# 🎨 ASSETS & MEDIA (GENERATED)
+# ==========================================
+# Generated assets
+/src/assets/generated/
+/dist/assets/
+
+# Image optimization cache
+.cache/
+.next/
+
+# ==========================================
+# 📚 DOCUMENTATION (GENERATED)
+# ==========================================
+# Generated documentation
+/docs/generated/
+/typedoc/
+
+# ==========================================
+# 🔧 DEVELOPMENT TOOLS
+# ==========================================
+# ESLint cache
+.eslintcache
+
+# Prettier cache  
+.prettiercache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Webpack
+.webpack/
+
+# Parcel
+.parcel-cache/
+
+# ==========================================
+# 💾 BACKUP & TEMPORARY FILES
+# ==========================================
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.tmp
+
+# Temporary folders
+tmp/
+temp/
+
+# ==========================================
+# 📊 PERFORMANCE & MONITORING
+# ==========================================
+# Bundle analyzer reports
+bundle-report.html
+stats.json
+
+# Lighthouse reports (if generated locally)
+lighthouse-report.html
+
+# ==========================================
+# 🎯 PROJECT-SPECIFIC EXCLUSIONS
+# ==========================================
+# Development sample data (if you create large test datasets)
+/sample-data/large-datasets/
+
+# User-uploaded content (if implementing file uploads later)
+/uploads/
+
+# Local configuration overrides
+config.local.json
+
+# ==========================================
+# 📝 NOTES & PLANNING (PERSONAL)
+# ==========================================
+# Personal notes (exclude if you create these)
+NOTES.md
+TODO.personal.md
+BRAINSTORM.md
+
+# Project documentation and planning files (root directory)
+/claude.md
+/planning.md
+/tasks.md
+/inventory-prd.md
